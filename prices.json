@@ -1,9 +1,9 @@
 {
  "app": "stem-ledger-prices",
- "date": "2026-11-13",
+ "date": "2026-11-23",
  "prices": {
   "1": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "150 stems for $389.99",
    "flower": "Standard / Hybrid Tea Rose",
    "pack": "25 stems for $109.99",
@@ -45,7 +45,7 @@
    "url": "https://fiftyflowers.com/products/mondial-white-rose"
   },
   "10": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "50 stems for $279.99",
    "flower": "Calla Lily (standard)",
    "pack": "25 stems for $179.99",
@@ -67,7 +67,7 @@
    "url": "https://fiftyflowers.com/products/white-standard-calla-lily-flower"
   },
   "11": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $314.99",
    "flower": "Lily \u2013 Asiatic",
    "pack": "20 stems for $144.99",
@@ -94,7 +94,7 @@
    "url": "https://fiftyflowers.com/products/light-pink-asiatic-lily"
   },
   "12": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "10 stems for $414.99",
    "flower": "Orchid \u2013 Phalaenopsis",
    "pack": "10 stems for $414.99",
@@ -111,7 +111,7 @@
    "url": "https://fiftyflowers.com/products/phalaenopsis-orchid-white"
   },
   "13": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "10 stems for $469.99",
    "flower": "Orchid \u2013 Cymbidium",
    "pack": "6 stems for $299.99",
@@ -138,7 +138,7 @@
    "url": "https://fiftyflowers.com/products/white-cymbidium-orchids-blush-pink-lip"
   },
   "14": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $654.99",
    "flower": "Tulip",
    "pack": "50 stems for $204.99",
@@ -175,7 +175,7 @@
    "url": "https://fiftyflowers.com/products/white-bulk-tulips"
   },
   "15": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "80 stems for $234.99",
    "flower": "Sweet Pea",
    "pack": "40 stems for $199.99",
@@ -197,7 +197,7 @@
    "url": "https://fiftyflowers.com/products/sweet-pea-white-flower"
   },
   "16": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $464.99",
    "flower": "Lisianthus",
    "pack": "20 stems for $144.99",
@@ -235,7 +235,7 @@
    "url": "https://fiftyflowers.com/products/lisianthus-white-wholesale-flower"
   },
   "17": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $444.99",
    "flower": "Scabiosa",
    "pack": "50 stems for $164.99",
@@ -267,7 +267,7 @@
    "url": "https://fiftyflowers.com/products/white-scabiosa-flower"
   },
   "18": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $434.99",
    "flower": "Stock",
    "pack": "30 stems for $149.99",
@@ -299,7 +299,7 @@
    "url": "https://fiftyflowers.com/products/stock-white-flower"
   },
   "19": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $374.99",
    "flower": "Snapdragon",
    "pack": "50 stems for $144.99",
@@ -331,7 +331,7 @@
    "url": "https://fiftyflowers.com/products/snapdragon-white-flower"
   },
   "2": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "144 stems for $609.99",
    "flower": "Garden Rose / David Austin",
    "pack": "24 stems for $159.99",
@@ -373,7 +373,7 @@
    "url": "https://fiftyflowers.com/products/white-ohara-garden-rose"
   },
   "20": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "90 stems for $519.99",
    "flower": "Delphinium / Larkspur",
    "pack": "30 stems for $234.99",
@@ -400,7 +400,7 @@
    "url": "https://fiftyflowers.com/products/white-delphinium-flower"
   },
   "21": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "210 stems for $404.99",
    "flower": "Baby's Breath (Gypsophila)",
    "pack": "7 stems for $79.99",
@@ -443,7 +443,7 @@
    "url": "https://fiftyflowers.com/products/bulk-babys-breath-flower-million-star"
   },
   "22": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $694.99",
    "flower": "Waxflower",
    "pack": "50 stems for $209.99",
@@ -481,7 +481,7 @@
    "url": "https://fiftyflowers.com/products/white-wax-flowers"
   },
   "23": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $354.99",
    "flower": "Queen Anne's Lace / Ammi",
    "pack": "50 stems for $154.99",
@@ -513,7 +513,7 @@
    "url": "https://fiftyflowers.com/products/queen-annes-lace-filler-flower"
   },
   "24": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $444.99",
    "flower": "Solidago / Goldenrod",
    "pack": "20 stems for $84.99",
@@ -555,7 +555,7 @@
    "url": "https://fiftyflowers.com/products/solidago-flowers-yellow"
   },
   "25": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $314.99",
    "flower": "Statice (sinuata)",
    "pack": "50 stems for $119.99",
@@ -587,7 +587,7 @@
    "url": "https://fiftyflowers.com/products/tissue-culture-statice-white-flower"
   },
   "26": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $344.99",
    "flower": "Hypericum (berries)",
    "pack": "50 stems for $159.99",
@@ -614,7 +614,7 @@
    "url": "https://fiftyflowers.com/products/creamy-white-hypericum-berries"
   },
   "27": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "400 stems for $384.99",
    "flower": "Carnations (standard)",
    "pack": "50 stems for $114.99",
@@ -661,7 +661,7 @@
    "url": "https://fiftyflowers.com/products/white-carnations-flower"
   },
   "28": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $289.99",
    "flower": "Mini / Spray Carnations",
    "pack": "80 stems for $124.99",
@@ -688,7 +688,7 @@
    "url": "https://fiftyflowers.com/products/white-carnation-flowers-spray"
   },
   "29": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $344.99",
    "flower": "Chrysanthemum \u2013 Football Mum",
    "pack": "30 stems for $144.99",
@@ -715,7 +715,7 @@
    "url": "https://fiftyflowers.com/products/white-football-mum-flower"
   },
   "3": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $464.99",
    "flower": "Spray Rose",
    "pack": "20 stems for $119.99",
@@ -747,7 +747,7 @@
    "url": "https://fiftyflowers.com/products/floreana-white-spray-roses"
   },
   "30": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $314.99",
    "flower": "Chrysanthemum \u2013 Spider / Decorative",
    "pack": "50 stems for $134.99",
@@ -779,7 +779,7 @@
    "url": "https://fiftyflowers.com/products/anastasia-spider-white-flowers"
   },
   "31": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "360 stems for $414.99",
    "flower": "Button Mum / Pompon",
    "pack": "45 stems for $114.99",
@@ -812,7 +812,7 @@
    "url": "https://fiftyflowers.com/products/zip-mini-button-pom-white-flower"
   },
   "32": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $324.99",
    "flower": "Sunflower (standard)",
    "pack": "25 stems for $134.99",
@@ -839,7 +839,7 @@
    "url": "https://fiftyflowers.com/products/sunflowers"
   },
   "33": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $374.99",
    "flower": "Gerbera Daisy",
    "pack": "20 stems for $114.99",
@@ -886,7 +886,7 @@
    "url": "https://fiftyflowers.com/products/white-gerber-daisy-flower"
   },
   "34": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "240 stems for $349.99",
    "flower": "Alstroemeria",
    "pack": "20 stems for $104.99",
@@ -923,7 +923,7 @@
    "url": "https://fiftyflowers.com/products/white-alstroemeria-fresh-flower"
   },
   "35": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $579.99",
    "flower": "Freesia",
    "pack": "50 stems for $164.99",
@@ -960,7 +960,7 @@
    "url": "https://fiftyflowers.com/products/white-freesia-flower"
   },
   "36": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $374.99",
    "flower": "Iris",
    "pack": "50 stems for $159.99",
@@ -992,7 +992,7 @@
    "url": "https://fiftyflowers.com/products/iris-pure-white-with-yellow-flower"
   },
   "37": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "60 stems for $394.99",
    "flower": "Lilac",
    "pack": "20 stems for $199.99",
@@ -1019,7 +1019,7 @@
    "url": "https://fiftyflowers.com/products/white-lilac-flower"
   },
   "38": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "20 stems for $279.99",
    "flower": "Lily of the Valley",
    "pack": "20 stems for $279.99",
@@ -1036,7 +1036,7 @@
    "url": "https://fiftyflowers.com/products/lily-of-the-valley-flower"
   },
   "39": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "40 stems for $259.99",
    "flower": "Hellebore",
    "pack": "40 stems for $259.99",
@@ -1053,7 +1053,7 @@
    "url": "https://fiftyflowers.com/products/hues-of-pink-designer-hellebore-flowers"
   },
   "4": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $974.99",
    "flower": "Peony",
    "pack": "20 stems for $344.99",
@@ -1090,7 +1090,7 @@
    "url": "https://fiftyflowers.com/products/duchess-white-peonies"
   },
   "40": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "30 stems for $449.99",
    "flower": "Amaryllis",
    "pack": "15 stems for $269.99",
@@ -1112,7 +1112,7 @@
    "url": "https://fiftyflowers.com/products/amaryllis-white-bulk-flower"
   },
   "41": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "20 stems for $209.99",
    "flower": "Anthurium",
    "pack": "20 stems for $209.99",
@@ -1129,7 +1129,7 @@
    "url": "https://fiftyflowers.com/products/seashell-white-tropical-anthurium-flower"
   },
   "42": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "80 stems for $344.99",
    "flower": "Protea \u2013 Pincushion",
    "pack": "20 stems for $144.99",
@@ -1156,7 +1156,7 @@
    "url": "https://fiftyflowers.com/products/orange-pin-cushion-flower"
   },
   "44": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $279.99",
    "flower": "Cosmos (chocolate)",
    "pack": "100 stems for $279.99",
@@ -1173,7 +1173,7 @@
    "url": "https://fiftyflowers.com/products/chocolate-cosmos-flower"
   },
   "45": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $344.99",
    "flower": "Celosia \u2013 Plume",
    "pack": "50 stems for $164.99",
@@ -1200,7 +1200,7 @@
    "url": "https://fiftyflowers.com/products/golden-yellow-feather-celosia"
   },
   "46": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $359.99",
    "flower": "Amaranthus (cascading)",
    "pack": "25 stems for $159.99",
@@ -1232,7 +1232,7 @@
    "url": "https://fiftyflowers.com/products/green-hanging-amaranthus-bulk-fall-greens"
   },
   "47": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $1049.99",
    "flower": "Astilbe",
    "pack": "50 stems for $299.99",
@@ -1264,7 +1264,7 @@
    "url": "https://fiftyflowers.com/products/white-astilbe-flower-november-to-april"
   },
   "48": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $444.99",
    "flower": "Veronica / Speedwell",
    "pack": "50 stems for $269.99",
@@ -1296,7 +1296,7 @@
    "url": "https://fiftyflowers.com/products/veronica-white-flower"
   },
   "49": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $374.99",
    "flower": "Craspedia (Billy Buttons)",
    "pack": "30 stems for $114.99",
@@ -1338,7 +1338,7 @@
    "url": "https://fiftyflowers.com/products/craspedia-billy-balls-yellow-flower"
   },
   "5": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "40 stems for $194.99",
    "flower": "Hydrangea (full mophead)",
    "pack": "10 stems for $89.99",
@@ -1365,7 +1365,7 @@
    "url": "https://fiftyflowers.com/products/white-hydrangea-flower"
   },
   "50": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $444.99",
    "flower": "Dusty Miller",
    "pack": "50 stems for $144.99",
@@ -1402,7 +1402,7 @@
    "url": "https://fiftyflowers.com/products/dusty-miller-greens"
   },
   "51": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "130 stems for $324.99",
    "flower": "Eucalyptus \u2013 Silver Dollar",
    "pack": "32.5 stems for $154.99",
@@ -1435,7 +1435,7 @@
    "url": "https://fiftyflowers.com/products/silver-dollar-eucalyptus-greens"
   },
   "52": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "130 stems for $334.99",
    "flower": "Eucalyptus \u2013 Seeded",
    "pack": "32.5 stems for $154.99",
@@ -1468,7 +1468,7 @@
    "url": "https://fiftyflowers.com/products/Seeded-Eucalyptus-Greenery"
   },
   "53": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "130 stems for $359.99",
    "flower": "Eucalyptus \u2013 Choose Your Own Pack (willow, seeded, silver dollar, gunni, baby blue)",
    "pack": "65 stems for $224.99",
@@ -1491,7 +1491,7 @@
    "url": "https://fiftyflowers.com/collections/greenery/products/choose-your-own-eucalyptus-greenery-premium-pack"
   },
   "54": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "195 stems for $444.99",
    "flower": "Eucalyptus \u2013 Baby Blue",
    "pack": "32.5 stems for $154.99",
@@ -1529,7 +1529,7 @@
    "url": "https://fiftyflowers.com/products/baby-eucalyptus-greenery"
   },
   "55": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "195 stems for $464.99",
    "flower": "Italian Ruscus",
    "pack": "32.5 stems for $199.99",
@@ -1567,7 +1567,7 @@
    "url": "https://fiftyflowers.com/products/italian-ruscus-greenery"
   },
   "56": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "450 stems for $334.99",
    "flower": "Israeli Ruscus",
    "pack": "75 stems for $119.99",
@@ -1605,7 +1605,7 @@
    "url": "https://fiftyflowers.com/products/israeli-ruscus-greenery"
   },
   "57": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "195 stems for $374.99",
    "flower": "Wedding Greenery Mix (leatherleaf, pittosporum, ruscus, ivy, lily grass)",
    "pack": "32.5 stems for $144.99",
@@ -1643,7 +1643,7 @@
    "url": "https://fiftyflowers.com/products/wedding-greenery-mix"
   },
   "58": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "345 stems for $479.99",
    "flower": "Salal / Lemon Leaf",
    "pack": "57.5 stems for $169.99",
@@ -1681,7 +1681,7 @@
    "url": "https://fiftyflowers.com/products/salal-lemon-leaf-greenery"
   },
   "59": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "225 stems for $449.99",
    "flower": "Olive Branch",
    "pack": "37.5 stems for $174.99",
@@ -1719,7 +1719,7 @@
    "url": "https://fiftyflowers.com/products/fresh-cut-olive-greenery"
   },
   "6": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $644.99",
    "flower": "Ranunculus",
    "pack": "20 stems for $104.99",
@@ -1761,7 +1761,7 @@
    "url": "https://fiftyflowers.com/products/white-ranunculus-fresh-cut-flower"
   },
   "60": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "270 stems for $434.99",
    "flower": "Pittosporum",
    "pack": "45 stems for $164.99",
@@ -1799,7 +1799,7 @@
    "url": "https://fiftyflowers.com/products/pittosporum-greenery"
   },
   "61": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "225 stems for $279.99",
    "flower": "Sword Fern",
    "pack": "90 stems for $179.99",
@@ -1827,7 +1827,7 @@
    "url": "https://fiftyflowers.com/products/sword-fern-greens"
   },
   "62": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "450 stems for $399.99",
    "flower": "Ivy (English / trailing)",
    "pack": "75 stems for $164.99",
@@ -1865,7 +1865,7 @@
    "url": "https://fiftyflowers.com/products/cascading-ivy-greenery"
   },
   "64": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "450 stems for $519.99",
    "flower": "Huckleberry / Huck",
    "pack": "75 stems for $174.99",
@@ -1903,7 +1903,7 @@
    "url": "https://fiftyflowers.com/products/huckleberry-greens"
   },
   "65": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "125 stems for $434.99",
    "flower": "Magnolia Leaves",
    "pack": "40 stems for $234.99",
@@ -1931,7 +1931,7 @@
    "url": "https://fiftyflowers.com/products/magnolia-greenery"
   },
   "66": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "60 stems for $349.99",
    "flower": "Monstera / Tropical Leaf",
    "pack": "30 stems for $209.99",
@@ -1953,7 +1953,7 @@
    "url": "https://fiftyflowers.com/products/monstera-leaves-tropical-greenery-medium"
   },
   "67": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "50 stems for $209.99",
    "flower": "Palm / Fan Palm",
    "pack": "50 stems for $209.99",
@@ -1971,7 +1971,7 @@
    "url": "https://fiftyflowers.com/products/palmetto-fans-green-bulk-filler"
   },
   "68": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "10 stems for $299.99",
    "flower": "Smilax / Vine",
    "pack": "5 stems for $209.99",
@@ -1993,7 +1993,7 @@
    "url": "https://fiftyflowers.com/products/smilax-greenery-wedding-vine"
   },
   "69": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "450 stems for $244.99",
    "flower": "Aspidistra / Cast Iron Leaf",
    "pack": "75 stems for $149.99",
@@ -2031,7 +2031,7 @@
    "url": "https://fiftyflowers.com/products/aspidistra-leaf-greenery"
   },
   "7": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $734.99",
    "flower": "Anemone",
    "pack": "50 stems for $219.99",
@@ -2068,7 +2068,7 @@
    "url": "https://fiftyflowers.com/products/white-with-dark-centers-fresh-cut-designer-anemones"
   },
   "70": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "270 stems for $279.99",
    "flower": "Plumosus / Tree Fern",
    "pack": "45 stems for $124.99",
@@ -2106,7 +2106,7 @@
    "url": "https://fiftyflowers.com/products/plumosa-fern-greenery"
   },
   "8": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "175 stems for $834.99",
    "flower": "Dahlia (medium\u2013large)",
    "pack": "15 stems for $159.99",
@@ -2148,7 +2148,7 @@
    "url": "https://fiftyflowers.com/products/white-dahlia-flower"
   },
   "9": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "70 stems for $469.99",
    "flower": "Dinner-plate Dahlia",
    "pack": "20 stems for $199.99",
@@ -2180,7 +2180,7 @@
    "url": "https://fiftyflowers.com/products/bridal-white-dinner-plate-dahlia"
   },
   "9001": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $444.99",
    "flower": "Lily \u2013 Oriental / Stargazer",
    "pack": "20 stems for $159.99",
@@ -2207,7 +2207,7 @@
    "url": "https://fiftyflowers.com/products/white-oriental-lilies"
   },
   "9003": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $324.99",
    "flower": "Limonium (Misty)",
    "pack": "20 stems for $79.99",
@@ -2244,7 +2244,7 @@
    "url": "https://fiftyflowers.com/products/white-limonium-flowers"
   },
   "9004": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "10 stems for $374.99",
    "flower": "Protea \u2013 King",
    "pack": "10 stems for $374.99",
@@ -2261,7 +2261,7 @@
    "url": "https://fiftyflowers.com/products/king-protea-flower"
   },
   "9005": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $779.99",
    "flower": "Celosia \u2013 Cockscomb",
    "pack": "25 stems for $254.99",
@@ -2288,7 +2288,7 @@
    "url": "https://fiftyflowers.com/products/celosia-coxcomb-pink-wholesale-flowers"
   },
   "9006": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $769.99",
    "flower": "Viburnum (Snowball)",
    "pack": "25 stems for $269.99",
@@ -2320,7 +2320,7 @@
    "url": "https://fiftyflowers.com/products/green-viburnum-flower"
   },
   "9007": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $289.99",
    "flower": "Thistle (Eryngium)",
    "pack": "50 stems for $144.99",
@@ -2347,7 +2347,7 @@
    "url": "https://fiftyflowers.com/products/blue-thistle-flower"
   },
   "9008": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "120 stems for $519.99",
    "flower": "Astrantia",
    "pack": "40 stems for $269.99",
@@ -2374,7 +2374,7 @@
    "url": "https://fiftyflowers.com/products/ivory-white-wedding-astrantia"
   },
   "9009": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $334.99",
    "flower": "Feverfew / Chamomile",
    "pack": "50 stems for $164.99",
@@ -2406,7 +2406,7 @@
    "url": "https://fiftyflowers.com/products/feverfew-daisy-wholesale-cut-flower"
   },
   "9010": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $409.99",
    "flower": "Yarrow (Achillea)",
    "pack": "50 stems for $159.99",
@@ -2438,7 +2438,7 @@
    "url": "https://fiftyflowers.com/products/ivory-white-cottage-yarrow-flowers"
   },
   "9011": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $344.99",
    "flower": "Nigella",
    "pack": "50 stems for $154.99",
@@ -2470,7 +2470,7 @@
    "url": "https://fiftyflowers.com/products/love-in-a-mist-white-nigella"
   },
   "9012": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $709.99",
    "flower": "Butterfly Ranunculus",
    "pack": "20 stems for $154.99",
@@ -2507,7 +2507,7 @@
    "url": "https://fiftyflowers.com/products/creamy-white-butterfly-ranunculus-flower"
   },
   "9013": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "175 stems for $854.99",
    "flower": "Dahlia \u2013 Ball",
    "pack": "15 stems for $169.99",
@@ -2549,7 +2549,7 @@
    "url": "https://fiftyflowers.com/products/ball-white-dahlia"
   },
   "9015": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "300 stems for $574.99",
    "flower": "Icelandic Poppy",
    "pack": "50 stems for $179.99",
@@ -2586,7 +2586,7 @@
    "url": "https://fiftyflowers.com/products/assorted-poppy-pack"
   },
   "9016": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "97.5 stems for $354.99",
    "flower": "Eucalyptus \u2013 Gunni",
    "pack": "32.5 stems for $164.99",
@@ -2614,7 +2614,7 @@
    "url": "https://fiftyflowers.com/products/gunnii-eucalyptus-greens"
   },
   "9017": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "1200 stems for $2799.99",
    "estimate": "Sold by the foot of garland, 4 to 6 inches wide. One foot is counted as about 6 stems of greenery. This is an estimate.",
    "flower": "Nagi Greens Garland",
@@ -2681,7 +2681,7 @@
    "url": "https://fiftyflowers.com/products/nagi-greens-garland"
   },
   "9018": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "200 stems for $354.99",
    "flower": "Lamb's Ear",
    "pack": "50 stems for $174.99",
@@ -2714,7 +2714,7 @@
    "url": "https://fiftyflowers.com/products/lambs-ear-greenery"
   },
   "9019": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "1200 stems for $2799.99",
    "estimate": "Sold by the foot of garland, 4 to 6 inches wide. One foot is counted as about 6 stems of greenery. This is an estimate.",
    "flower": "Plumosus and Sprengeri Greens Garland",
@@ -2781,7 +2781,7 @@
    "url": "https://fiftyflowers.com/products/plumosus-sprengeri-greens-garland"
   },
   "9020": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "240 stems for $374.99",
    "flower": "Leucadendron",
    "pack": "50 stems for $154.99",
@@ -2808,7 +2808,7 @@
    "url": "https://fiftyflowers.com/products/safari-sunset-leucadendron"
   },
   "9021": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "100 stems for $404.99",
    "flower": "Pampas Grass (dried)",
    "pack": "25 stems for $199.99",
@@ -2840,7 +2840,7 @@
    "url": "https://fiftyflowers.com/products/dried-pampas-grass"
   },
   "9022": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "bulkPack": "1170 stems for $534.99",
    "flower": "Bunny Tail (dried)",
    "pack": "292.5 stems for $174.99",
@@ -2872,7 +2872,7 @@
  "source": "FiftyFlowers",
  "suppliers": {
   "Bloomingmore": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "prices": {
     "1": {
      "flower": "Standard / Hybrid Tea Rose",
@@ -3760,7 +3760,7 @@
    "site": "https://bloomingmore.com"
   },
   "Flower Explosion": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "prices": {
     "1": {
      "flower": "Standard / Hybrid Tea Rose",
@@ -4619,7 +4619,7 @@
    "site": "https://flowerexplosion.com"
   },
   "Flower Moxie": {
-   "asOf": "2026-11-13",
+   "asOf": "2026-11-23",
    "prices": {
     "1": {
      "flower": "Standard / Hybrid Tea Rose",
